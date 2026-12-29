@@ -1,0 +1,69 @@
+#background-vanta {
+    width: 100%;
+    z-index: 0;
+    display: flex;
+    justify-content: center;
+}
+
+#background-vanta .img img {
+    border-radius: 50%;
+    height: 200px;
+}
+
+.bg {
+    background-image: url('../../assets/img/bg.jpg');
+    background-position: center;
+    background-repeat: no-repeat; 
+    background-size: cover;
+}
+
+.wrapper {
+    text-align: center;
+    padding-top: 30px;
+    color: aliceblue;
+}
+
+.wrapper .title {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.wrapper .subtitle {
+    font-size: 17px;
+    letter-spacing: 1px;
+    line-height: 25px;
+}
+
+.wrapper .wrapper-typed-strings {
+   margin-top: 20px;
+   font-size: 20px;
+   height: 60px;
+}
+
+    
+@media (min-width: 1024px) {
+    #background-vanta .img {
+       
+    }
+    .wrapper .title {
+        font-size: 30px;
+    }
+    .wrapper .subtitle {
+        font-size: 20px;
+    }
+    .wrapper .wrapper-typed-strings {
+        font-size: 25px;
+     }
+     #section1 .intro {
+        height: 375px;
+    }
+    
+}
+
+@media (min-width: 768px) {
+     #section1 .intro {
+        height: 345px;
+    }
+    
+}

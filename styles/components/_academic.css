@@ -1,0 +1,29 @@
+#academic {
+    color: aliceblue;
+    padding: 0px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#academic h3 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#academic .container {
+    width: 100%;
+}
+
+#academic .container p {
+  margin-bottom: 20px;
+}
+
+@media (min-width: 1024px) { 
+    #academic h3 {
+        font-size: 30px;
+    }
+    #academic .container {
+        width: 700px;
+    }
+}

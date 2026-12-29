@@ -1,0 +1,29 @@
+#experiences {
+    color: aliceblue;
+    padding: 0px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#experiences h3 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#experiences .container {
+    width: 100%;
+}
+
+#experiences .container p {
+    margin-bottom: 20px;
+}
+
+@media (min-width: 1024px) { 
+    #experiences h3 {
+        font-size: 30px;
+    }
+    #experiences .container {
+        width: 700px;
+    }
+}

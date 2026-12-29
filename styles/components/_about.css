@@ -1,0 +1,38 @@
+#about {
+    color: aliceblue;
+    padding: 0px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#about h3 {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#about .container {
+    width: 100%
+}
+
+#about .container .wrapper-list-service {
+    margin-top: 20px;
+}
+
+#about .container .wrapper-list-service p {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+
+@media (min-width: 1024px) { 
+    #about h3 {
+        font-size: 30px;
+    }
+    #about .container {
+        width: 700px;
+    }
+}
+
+
+
